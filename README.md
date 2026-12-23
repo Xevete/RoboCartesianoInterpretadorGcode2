@@ -9,5 +9,5 @@ Interpretador Gcode para robo cartesiano
 * Serial ports
 
 ### Informrações
-* [Software do TCC DESENVOLVIMENTO_DE_UM_ROBÔ_CARTESIANO_ACIONADO_POR_CNC](https://www.academia.edu/30789547/DESENVOLVIMENTO_DE_UM_ROB%C3%94_CARTESIANO_ACIONADO_POR_CNC)
+* [Software do TCC DESENVOLVIMENTO_DE_UM_ROBÔ_CARTESIANO_ACIONADO_POR_CNC](https://repositorio.unisc.br/items/7fcb2c8d-18b1-4862-9d04-3f07a44d1747)
 * **Comunicação com microcontrolador**=Promove a comunicação com o microcontrolador PIC16F628A usilizado como base do hardware do robô.  
